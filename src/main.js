@@ -4,6 +4,7 @@ import './styles/charts.css';
 import './styles/toolbar.css';
 import { initDB, reloadYear, queryFlows, queryTotal, querySelfFlow, querySelfFlowBands, querySelfFlowDistance, queryReachFlows, queryNeighborFlows } from './db.js';
 import { initMap, updateLayers, switchTheme, flyToArea, loadBoundaries, updateChoropleth, setFlowVisible, setPolygonsVisible, setSelfFlow, initPolygonInteraction, loadInfoOnlyPlaces, loadNeighborZones, updateNeighborFlowIndex, setNeighborAggregation } from './map.js';
+import { initModals } from './modals.js';
 import { initSidebar, updateSidebarStats, setInfoOnlyPlaces, syncAreaTypeToggle, syncGeoMode, showUnlockToast } from './sidebar.js';
 import { initCharts, updateCharts, exportBarPng, exportBarCsv, exportSankeyPng, exportSankeyCsv, exportDemoPng, exportDemoCsv, exportReachPng, exportReachCsv, exportIndustryPng, exportIndustryCsv, exportTransportPng, exportTransportCsv, exportTravelTimePng, exportTravelTimeCsv, resizeCharts, setTrendsData } from './charts.js';
 
@@ -201,6 +202,7 @@ async function _loadAcs(base, year) {
 
 // ── Boot ─────────────────────────────────────────────────────────────────────
 async function main() {
+  initModals();        // welcome / about / credits — no data dependency
   _initPanelToggles(); // no data dependency — run immediately so mobile layout is correct from the start
   state.wsUnlocked = _checkWsUnlock();
   _initSecretUnlock();

@@ -516,27 +516,8 @@
 }
 
 /* ============================================================
-   FOOTER ATTRIBUTION
+   MODAL LINK BUTTONS (About / Data & Credits)
    ============================================================ */
-.sidebar-attribution {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  margin-top: auto;
-}
-
-.sidebar-attribution a {
-  font-size: 10.5px;
-  color: var(--ink-4);
-  text-decoration-line: underline;
-  text-underline-offset: 2px;
-  line-height: 1.5;
-}
-
-.sidebar-attribution a:hover {
-  color: var(--ink-3);
-}
-
 .credits-link-btn {
   align-self: flex-start;
   font-size: 12px;
@@ -557,11 +538,59 @@
   border-color: var(--rule-strong);
 }
 
-.attribution-links {
+/* ── Welcome modal ─────────────────────────────────────────── */
+#welcome-backdrop .credits-modal { max-width: 520px; }
+
+.welcome-gaps { margin: 16px 0 0; }
+
+.welcome-caveat {
+  font-size: 11.5px;
+  font-style: italic;
+  color: var(--ink-3);
+  margin: 8px 0 0;
+}
+
+.welcome-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.welcome-hide {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--ink-3);
+  cursor: pointer;
+  user-select: none;
+}
+
+.welcome-hide input { margin: 0; accent-color: var(--navy); cursor: pointer; }
+
+.welcome-actions {
   display: flex;
   gap: 6px;
   flex-wrap: wrap;
 }
+
+.welcome-start-btn {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  font-family: inherit;
+  padding: 5px 14px;
+  color: var(--paper);
+  background: var(--navy);
+  border: 1px solid var(--navy);
+  border-radius: 1px;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.welcome-start-btn:hover { opacity: 0.88; }
 
 /* About modal body text */
 .about-body {

@@ -205,8 +205,8 @@ a { color: inherit; }
     color: var(--ink);
   }
 
-  /* Theme toggle must never be squeezed off screen */
-  #theme-toggle { flex-shrink: 0; }
+  /* Theme toggle + info button must never be squeezed off screen */
+  .mast-actions { flex-shrink: 0; }
 }
 
 .body-grid.left-collapsed  { grid-template-columns: 0px 1fr var(--right-rail-width); }
@@ -387,7 +387,13 @@ a { color: inherit; }
 
 .year-select-hidden { display: none; }
 
-/* ── Theme toggle ──────────────────────────────────────────── */
+/* ── Theme toggle + info button ────────────────────────────── */
+.mast-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .theme-toggle {
   width: 36px;
   height: 36px;
