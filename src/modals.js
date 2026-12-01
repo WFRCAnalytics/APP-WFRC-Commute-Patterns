@@ -102,7 +102,7 @@ const ABOUT_HTML = `
 
   <div class="credits-section">
     <div class="credits-section-label">What this map shows</div>
-    <p class="about-body">Commute flows between Utah cities, counties, and neighboring-state areas using anonymized employment data from the US Census Bureau. Flows represent workers' <strong>reported home and work locations</strong> — not daily travel routes. A flow from Provo to Salt Lake City indicates that workers live in Provo and their employers report their place of work as Salt Lake City; it does not imply that the worker necessarily travels between those locations every workday.</p>
+    <p class="about-body">Commute flows between Utah cities, counties, and neighboring-state areas using US Census Bureau data anonymized from payroll records. Flows show <strong>generalized locations for where residents live and work</strong> — not daily travel routes. A flow from Provo to Salt Lake City indicates that workers live in Provo and their employers report their place of work as Salt Lake City; it does not imply that the worker necessarily travels between those locations every workday.</p>
   </div>
 
   <div class="credits-section">
@@ -114,7 +114,7 @@ const ABOUT_HTML = `
     <div class="credits-section-label">Data limitations</div>
     <ul class="credits-list">
       <li><strong>Unincorporated areas</strong> within each county are grouped under a single label (e.g. "Salt Lake County Unincorporated") and are not available as individual selectable zones.</li>
-      <li><strong>Hill Air Force Base</strong> and similar federal sites are underrepresented. Federal and military positions are not covered by Unemployment Insurance wage records, so commute flows to and from these sites are not fully reflected in this data.</li>
+      <li><strong>Hill Air Force Base</strong> and similar federal sites are underrepresented. Military positions are not covered by Unemployment Insurance wage records, so commute flows to and from these sites are not fully reflected in this data.</li>
     </ul>
   </div>
 
