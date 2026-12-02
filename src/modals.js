@@ -70,7 +70,7 @@ const WELCOME_HTML = `
   <div class="credits-section welcome-gaps">
     <div class="credits-section-label">Known gaps</div>
     <ul class="credits-list">
-      <li><strong>Military personnel</strong> aren't included, so Hill Air Force Base is greatly undercounted.</li>
+      <li><strong>Military and civilian on-base employment</strong> is not included, so Hill Air Force Base and similar sites are greatly undercounted.</li>
       <li><strong>Employer-reported locations can be wrong.</strong> In past years, we've noticed University of Utah jobs placed in Millcreek.</li>
     </ul>
     <p class="welcome-caveat">Similar issues may exist in any year.</p>
@@ -114,7 +114,8 @@ const ABOUT_HTML = `
     <div class="credits-section-label">Data limitations</div>
     <ul class="credits-list">
       <li><strong>Unincorporated areas</strong> within each county are grouped under a single label (e.g. "Salt Lake County Unincorporated") and are not available as individual selectable zones.</li>
-      <li><strong>Hill Air Force Base</strong> and similar federal sites are underrepresented. Military positions are not covered by Unemployment Insurance wage records, so commute flows to and from these sites are not fully reflected in this data.</li>
+      <li><strong>Job coverage:</strong> LEHD is built from state Unemployment Insurance (UI) wage records, which do not cover military personnel, self-employed workers, or informal employment. Federal civilian jobs are added from Office of Personnel Management (OPM) records for 2010 onward, but some agencies are excluded.</li>
+      <li><strong>Hill Air Force Base</strong> and similar federal sites are therefore underrepresented, and commute flows to and from these sites are not fully reflected in this data.</li>
     </ul>
   </div>
 
