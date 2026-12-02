@@ -115,7 +115,7 @@ const ABOUT_HTML = `
     <ul class="credits-list">
       <li><strong>Unincorporated areas</strong> within each county are grouped under a single label (e.g. "Salt Lake County Unincorporated") and are not available as individual selectable zones.</li>
       <li><strong>Job coverage:</strong> LEHD is built from state Unemployment Insurance (UI) wage records, which do not cover military personnel, self-employed workers, or informal employment. Federal civilian jobs are added from Office of Personnel Management (OPM) records for 2010 onward, but some agencies are excluded.</li>
-      <li><strong>Hill Air Force Base</strong> and similar federal sites are therefore underrepresented, and commute flows to and from these sites are not fully reflected in this data.</li>
+      <li><strong>Hill Air Force Base</strong> and similar sites are therefore underrepresented, and commute flows to and from these sites are not fully reflected in this data.</li>
     </ul>
   </div>
 
