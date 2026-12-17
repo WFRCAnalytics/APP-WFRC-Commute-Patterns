@@ -245,6 +245,8 @@ a { color: inherit; }
   gap: 14px;
 }
 
+.mast-logo-link { display: flex; flex-shrink: 0; }
+
 .mast-logo {
   height: 45px;
   width: auto;
