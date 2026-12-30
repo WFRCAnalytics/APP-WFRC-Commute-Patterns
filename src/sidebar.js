@@ -54,7 +54,7 @@ export function initSidebar({
   panel.innerHTML = `
     <!-- GEOGRAPHY MODE -->
     <div class="rail-section tight">
-      <div class="eyebrow">Geography</div>
+      <div class="eyebrow" id="geo-eyebrow">Geography</div>
       <div class="type-strip" id="geomode-toggle" role="group" aria-label="Geography mode">
         <button data-value="census"   class="${state.geoMode !== 'planning' && state.geoMode !== 'workshop' ? 'active' : ''}">Civic Boundaries</button>
         <button data-value="planning" class="${state.geoMode === 'planning' ? 'active' : ''}">Planning Districts</button>

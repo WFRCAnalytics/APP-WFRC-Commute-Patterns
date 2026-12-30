@@ -34,7 +34,7 @@ const DISPLAY_TYPES_BY_MODE = {
 };
 
 // Hidden Workshop Areas mode. Not documented anywhere in the UI — unlocked
-// by clicking the masthead title (.mast-titles) 5 times within 2 seconds
+// by clicking the "Geography" heading in the left panel (#geo-eyebrow) 5 times within 2 seconds
 // (see _initSecretUnlock), or by visiting once with ?ws=1. Either path
 // stores a timestamp and reloads; from then on the real "Workshop Areas"
 // mode button exists for that browser for a sliding 24h window — every
@@ -84,17 +84,19 @@ function _checkWsUnlock() {
   return false;
 }
 
-// 5 clicks on the title (the logo is a link to wfrc.utah.gov) within 2 seconds toggles Workshop Areas mode: unlocks
+// 5 clicks on the "Geography" heading (the logo is a link to wfrc.utah.gov) within 2 seconds toggles Workshop Areas mode: unlocks
 // it if locked, locks it back immediately (no 24h wait) if already unlocked.
 function _initSecretUnlock() {
-  const brand = document.querySelector('.mast-titles');
-  if (!brand) return;
+  // Delegated on document: the sidebar is rendered later via innerHTML, so the
+  // "Geography" eyebrow (#geo-eyebrow) doesn't exist yet at boot.
+  const brand = document;
 
   const WINDOW_MS = 2000;
   const NEEDED    = 5;
   let clicks = [];
 
-  brand.addEventListener('click', () => {
+  brand.addEventListener('click', e => {
+    if (!e.target.closest('#geo-eyebrow')) return;
     const now = Date.now();
     clicks = clicks.filter(t => now - t < WINDOW_MS);
     clicks.push(now);
